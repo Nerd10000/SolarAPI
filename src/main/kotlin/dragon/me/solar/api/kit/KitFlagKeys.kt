@@ -84,21 +84,24 @@ object KitFlagKeys {
         FlagKey.of("solar:maps", stringListClass, listOf("*"), stringListCodec)
 
     @JvmStatic
-    fun all(): List<FlagKey<*>> = Collections.unmodifiableList(listOf(
-        MAX_HEALTH,
-        NATURAL_REGENERATION,
-        NATURAL_SATURATION,
-        HUNGER_LOSS,
-        PEARL_COOLDOWN,
-        GOLDEN_APPLE_COOLDOWN,
-        WIND_CHARGE_COOLDOWN,
-        PREVENT_BLOCK_PLACE,
-        PREVENT_BLOCK_BREAK,
-        PREVENT_ITEM_DROP,
-        PREVENT_MOVEMENT_BEFORE_START,
-        ALLOW_ITEM_PICKUP,
-        MAPS
-    ))
+    fun all(): List<FlagKey<*>> = Collections.unmodifiableList(
+        listOf(
+            MAX_HEALTH,
+            NATURAL_REGENERATION,
+            NATURAL_SATURATION,
+            HUNGER_LOSS,
+            PEARL_COOLDOWN,
+            GOLDEN_APPLE_COOLDOWN,
+            WIND_CHARGE_COOLDOWN,
+            PREVENT_BLOCK_PLACE,
+            PREVENT_BLOCK_BREAK,
+            PREVENT_ITEM_DROP,
+            PREVENT_MOVEMENT_BEFORE_START,
+            ALLOW_ITEM_PICKUP,
+            COUNTDOWN,
+            MAPS
+        )
+    )
 
     /** Registers Solar's built-ins in an existing registry. */
     @JvmStatic
