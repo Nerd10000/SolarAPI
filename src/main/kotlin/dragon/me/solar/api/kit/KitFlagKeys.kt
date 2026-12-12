@@ -76,6 +76,10 @@ object KitFlagKeys {
         FlagKey.of("solar:allow-item-pickup", Boolean::class.javaObjectType, true, FlagCodecs.BOOLEAN)
 
     @JvmField
+    val COUNTDOWN: FlagKey<Int> =
+        FlagKey.of("solar:countdown", Int::class.javaObjectType, 3, FlagCodecs.INTEGER)
+
+    @JvmField
     val MAPS: FlagKey<List<String>> =
         FlagKey.of("solar:maps", stringListClass, listOf("*"), stringListCodec)
 
