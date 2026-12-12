@@ -45,11 +45,11 @@
         {
           "name": "solar-api-2.1.1.jar",
           "url": "solar-api-2.1.1.jar",
-          "size": 92035,
-          "sha512": "a3abc753fad760c828d789182a21e7d7e67bc799e25ff1dcbae919f758164e017ab8ba99fa8f46489f796b2238878551ad748554ca724164f218ebebeaaebca6",
-          "sha256": "6dd5af4c37e4ba4988540b258d44611583ceb366212941ce9414a83b1883dcfc",
-          "sha1": "672d66bf5f3f1b14c2ae260c7afbbfc6b32f4bdb",
-          "md5": "e49d92180ec5182ef0a8b8f15a2fbae6"
+          "size": 92047,
+          "sha512": "64e50a0f189516d3dd756da75f249a9fc9d4bd88c2e9d5b84e1c48544e8712d24f6178d4b80d846a0e54201a5a000498261d14ae04b7a3d2a6ab26b0373dd969",
+          "sha256": "795a0c7ffe8a931db0afea23c5a6878d753aeecf6d693c62be1b3ac1e727a27b",
+          "sha1": "adf23e1db2c07c1965fad1cd2883331222d16a95",
+          "md5": "f99780f7dab8b464a1b93b1e6ff90b0e"
         }
       ]
     },
@@ -84,11 +84,11 @@
         {
           "name": "solar-api-2.1.1.jar",
           "url": "solar-api-2.1.1.jar",
-          "size": 92035,
-          "sha512": "a3abc753fad760c828d789182a21e7d7e67bc799e25ff1dcbae919f758164e017ab8ba99fa8f46489f796b2238878551ad748554ca724164f218ebebeaaebca6",
-          "sha256": "6dd5af4c37e4ba4988540b258d44611583ceb366212941ce9414a83b1883dcfc",
-          "sha1": "672d66bf5f3f1b14c2ae260c7afbbfc6b32f4bdb",
-          "md5": "e49d92180ec5182ef0a8b8f15a2fbae6"
+          "size": 92047,
+          "sha512": "64e50a0f189516d3dd756da75f249a9fc9d4bd88c2e9d5b84e1c48544e8712d24f6178d4b80d846a0e54201a5a000498261d14ae04b7a3d2a6ab26b0373dd969",
+          "sha256": "795a0c7ffe8a931db0afea23c5a6878d753aeecf6d693c62be1b3ac1e727a27b",
+          "sha1": "adf23e1db2c07c1965fad1cd2883331222d16a95",
+          "md5": "f99780f7dab8b464a1b93b1e6ff90b0e"
         }
       ]
     },
@@ -104,11 +104,11 @@
         {
           "name": "solar-api-2.1.1-sources.jar",
           "url": "solar-api-2.1.1-sources.jar",
-          "size": 23051,
-          "sha512": "0bcee5159d32cce7233502a699925991918875bfda1de221ae75e0993d788f2b1484b8a94e44134f7456717de1d8f2066f079c6595d3f0610dac9d56f32af36e",
-          "sha256": "b45621504f261d92555f71c125d968769ab1876ed0e79b8d0b01ea571b39a309",
-          "sha1": "4be3f3af99eb6d7a71093f381acb117b738aa890",
-          "md5": "1cbcdef16059e13a08835997430946f0"
+          "size": 23063,
+          "sha512": "2fdb1452020b8c4d9f879bb72f450458b27ab32ac9362f39863920dfe2bcde5a78c79c0429d47bb8d78d59c1422df06f21baa2b65331bdc16ed2bf983cb6307f",
+          "sha256": "c3669f09cd20c8cb68ced286a4ff79a08b9b44cf0f5538a69a8236ceb45e8a93",
+          "sha1": "b5064ec1ad56a7d70352dfe1d98e9ca8a2e31a5d",
+          "md5": "f0951abaa354be7728d5471ba2d50ffe"
         }
       ]
     },
