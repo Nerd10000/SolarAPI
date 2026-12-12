@@ -1,0 +1,136 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dragon.me",
+    "module": "solar-api",
+    "version": "2.1.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.6.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.papermc.paper",
+          "module": "paper-api",
+          "version": {
+            "requires": "1.21.11-R0.1-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "solar-api-2.1.1.jar",
+          "url": "solar-api-2.1.1.jar",
+          "size": 92035,
+          "sha512": "a3abc753fad760c828d789182a21e7d7e67bc799e25ff1dcbae919f758164e017ab8ba99fa8f46489f796b2238878551ad748554ca724164f218ebebeaaebca6",
+          "sha256": "6dd5af4c37e4ba4988540b258d44611583ceb366212941ce9414a83b1883dcfc",
+          "sha1": "672d66bf5f3f1b14c2ae260c7afbbfc6b32f4bdb",
+          "md5": "e49d92180ec5182ef0a8b8f15a2fbae6"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.papermc.paper",
+          "module": "paper-api",
+          "version": {
+            "requires": "1.21.11-R0.1-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "solar-api-2.1.1.jar",
+          "url": "solar-api-2.1.1.jar",
+          "size": 92035,
+          "sha512": "a3abc753fad760c828d789182a21e7d7e67bc799e25ff1dcbae919f758164e017ab8ba99fa8f46489f796b2238878551ad748554ca724164f218ebebeaaebca6",
+          "sha256": "6dd5af4c37e4ba4988540b258d44611583ceb366212941ce9414a83b1883dcfc",
+          "sha1": "672d66bf5f3f1b14c2ae260c7afbbfc6b32f4bdb",
+          "md5": "e49d92180ec5182ef0a8b8f15a2fbae6"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "solar-api-2.1.1-sources.jar",
+          "url": "solar-api-2.1.1-sources.jar",
+          "size": 23051,
+          "sha512": "0bcee5159d32cce7233502a699925991918875bfda1de221ae75e0993d788f2b1484b8a94e44134f7456717de1d8f2066f079c6595d3f0610dac9d56f32af36e",
+          "sha256": "b45621504f261d92555f71c125d968769ab1876ed0e79b8d0b01ea571b39a309",
+          "sha1": "4be3f3af99eb6d7a71093f381acb117b738aa890",
+          "md5": "1cbcdef16059e13a08835997430946f0"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "solar-api-2.1.1-javadoc.jar",
+          "url": "solar-api-2.1.1-javadoc.jar",
+          "size": 261,
+          "sha512": "1487e5a20c9e4d74f298e07c42e96a61be11b7a768c3fbc199ee138cd68e1fc2267d1cfe3f11f288acc05df755315344d052cc5f6f751f126ab4fe1caa5125ea",
+          "sha256": "c6deada2fac53b8ea6523dbda77597b128006674616f140f04df23264c6d1aa3",
+          "sha1": "2ad14aed781c4a73ed4dbb421966d408a0a06686",
+          "md5": "f43436d6bec321290f6af228ad602604"
+        }
+      ]
+    }
+  ]
+}
