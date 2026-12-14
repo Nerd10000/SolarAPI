@@ -3,7 +3,7 @@
   "component": {
     "group": "dragon.me",
     "module": "solar-api",
-    "version": "2.1.1",
+    "version": "2.1.2",
     "attributes": {
       "org.gradle.status": "release"
     }
@@ -43,13 +43,13 @@
       ],
       "files": [
         {
-          "name": "solar-api-2.1.1.jar",
-          "url": "solar-api-2.1.1.jar",
-          "size": 92047,
-          "sha512": "64e50a0f189516d3dd756da75f249a9fc9d4bd88c2e9d5b84e1c48544e8712d24f6178d4b80d846a0e54201a5a000498261d14ae04b7a3d2a6ab26b0373dd969",
-          "sha256": "795a0c7ffe8a931db0afea23c5a6878d753aeecf6d693c62be1b3ac1e727a27b",
-          "sha1": "adf23e1db2c07c1965fad1cd2883331222d16a95",
-          "md5": "f99780f7dab8b464a1b93b1e6ff90b0e"
+          "name": "solar-api-2.1.2.jar",
+          "url": "solar-api-2.1.2.jar",
+          "size": 92048,
+          "sha512": "91f5d4eba9fc2491efc13dad3d5d88630b87843e3382e378580900841bd0e13f140866b09daf0af930a8302d09b6271dde552d20665b48f422a9f85dcbfb94ba",
+          "sha256": "b93cd9abaae4df79883387691b88366d79cb51831a31e0ccb4e60cabfa4a5d9d",
+          "sha1": "1c77aed980ca640fb4adb0e3a4b6458acc7641e7",
+          "md5": "d889cdbdd69076f2f93cab41b539f993"
         }
       ]
     },
@@ -82,13 +82,13 @@
       ],
       "files": [
         {
-          "name": "solar-api-2.1.1.jar",
-          "url": "solar-api-2.1.1.jar",
-          "size": 92047,
-          "sha512": "64e50a0f189516d3dd756da75f249a9fc9d4bd88c2e9d5b84e1c48544e8712d24f6178d4b80d846a0e54201a5a000498261d14ae04b7a3d2a6ab26b0373dd969",
-          "sha256": "795a0c7ffe8a931db0afea23c5a6878d753aeecf6d693c62be1b3ac1e727a27b",
-          "sha1": "adf23e1db2c07c1965fad1cd2883331222d16a95",
-          "md5": "f99780f7dab8b464a1b93b1e6ff90b0e"
+          "name": "solar-api-2.1.2.jar",
+          "url": "solar-api-2.1.2.jar",
+          "size": 92048,
+          "sha512": "91f5d4eba9fc2491efc13dad3d5d88630b87843e3382e378580900841bd0e13f140866b09daf0af930a8302d09b6271dde552d20665b48f422a9f85dcbfb94ba",
+          "sha256": "b93cd9abaae4df79883387691b88366d79cb51831a31e0ccb4e60cabfa4a5d9d",
+          "sha1": "1c77aed980ca640fb4adb0e3a4b6458acc7641e7",
+          "md5": "d889cdbdd69076f2f93cab41b539f993"
         }
       ]
     },
@@ -102,13 +102,13 @@
       },
       "files": [
         {
-          "name": "solar-api-2.1.1-sources.jar",
-          "url": "solar-api-2.1.1-sources.jar",
+          "name": "solar-api-2.1.2-sources.jar",
+          "url": "solar-api-2.1.2-sources.jar",
           "size": 23063,
-          "sha512": "2fdb1452020b8c4d9f879bb72f450458b27ab32ac9362f39863920dfe2bcde5a78c79c0429d47bb8d78d59c1422df06f21baa2b65331bdc16ed2bf983cb6307f",
-          "sha256": "c3669f09cd20c8cb68ced286a4ff79a08b9b44cf0f5538a69a8236ceb45e8a93",
-          "sha1": "b5064ec1ad56a7d70352dfe1d98e9ca8a2e31a5d",
-          "md5": "f0951abaa354be7728d5471ba2d50ffe"
+          "sha512": "8b5da5d994404963733e9d3d4083a70d1263a87d162bbc1b345ed74020678273c52db1d677cff06ab081047ca07c59e41578ac617f6ea1cecdc6efc33a56953e",
+          "sha256": "c258a2b4014d8f2379a27c9803b9bd5bb4bb1e0805a9676b640f9a4e0530e554",
+          "sha1": "46d39d9a8a29b07bd6eb309f5d67d4a66b6b0de8",
+          "md5": "33d1facb6e6ebc290c35878f7ad96fa4"
         }
       ]
     },
@@ -122,8 +122,8 @@
       },
       "files": [
         {
-          "name": "solar-api-2.1.1-javadoc.jar",
-          "url": "solar-api-2.1.1-javadoc.jar",
+          "name": "solar-api-2.1.2-javadoc.jar",
+          "url": "solar-api-2.1.2-javadoc.jar",
           "size": 261,
           "sha512": "1487e5a20c9e4d74f298e07c42e96a61be11b7a768c3fbc199ee138cd68e1fc2267d1cfe3f11f288acc05df755315344d052cc5f6f751f126ab4fe1caa5125ea",
           "sha256": "c6deada2fac53b8ea6523dbda77597b128006674616f140f04df23264c6d1aa3",
