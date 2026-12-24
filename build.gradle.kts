@@ -6,7 +6,7 @@ plugins {
 }
 
 group = "dragon.me"
-version = "2.1.2"
+version = "2.1.6"
 base {
     archivesName.set("solar-api")
 }
@@ -64,3 +64,5 @@ publishing {
         }
     }
 }
+
+
