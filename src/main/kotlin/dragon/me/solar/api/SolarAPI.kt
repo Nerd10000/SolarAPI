@@ -1,5 +1,6 @@
 package dragon.me.solar.api
 
+import dragon.me.solar.api.gates.animation.GateAnimationRegistry
 import dragon.me.solar.api.flags.FlagRegistry
 import dragon.me.solar.api.kit.KitAPI
 import dragon.me.solar.api.match.MatchAPI
@@ -27,6 +28,9 @@ interface SolarAPI {
     val parties: PartyAPI
     val arenas: ArenaAPI
 
+    /** Register addon gate animations on the server thread. */
+    val gateAnimations: GateAnimationRegistry
+
     @Deprecated("Use the matches property")
     fun getMatchAPI(): MatchAPI = matches
 
@@ -41,6 +45,8 @@ interface SolarAPI {
 
     companion object {
         /** Current public API semantic version. */
-        const val API_VERSION: String = "2.1.2"
+        const val API_VERSION: String = "2.1.6"
     }
 }
+
+
